@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple seven-day weather forecast website.">
+  <title>Weatherly | Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Weatherly home"><span class="brand-icon">☀</span> Weatherly</a>
+      <span class="tagline">Your weather, at a glance</span>
+    </header>
+
+    <section class="search-section" aria-labelledby="page-title">
+      <p class="eyebrow">WEATHER DASHBOARD</p>
+      <h1 id="page-title">How's the sky today?</h1>
+      <p class="intro">Find current conditions and your seven-day forecast.</p>
+      <form id="search-form" class="search-form">
+        <label class="sr-only" for="city-input">Enter a city name</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="city-input" type="text" placeholder="Search city, e.g. Hyderabad" autocomplete="off" required>
+        <button type="submit">Search <span aria-hidden="true">→</span></button>
+      </form>
+      <p id="status-message" class="status" role="status" aria-live="polite">Showing sample weather. Search for a city to see live data.</p>
+    </section>
+
+    <section class="current-card" aria-labelledby="current-heading">
+      <div class="current-main">
+        <div>
+          <p class="card-kicker">CURRENT WEATHER</p>
+          <h2 id="current-heading">Hyderabad, IN</h2>
+          <p id="current-date" class="date-line">Today</p>
+          <p id="current-condition" class="condition">Partly cloudy</p>
+        </div>
+        <div class="current-temperature">
+          <span id="current-icon" class="weather-icon" aria-hidden="true">🌤️</span>
+          <strong id="current-temp">29°</strong>
+          <span class="feels-like" id="feels-like">Feels like 31°</span>
+        </div>
+      </div>
+      <div class="weather-details">
+        <div class="detail"><span class="detail-icon">💨</span><div><span class="detail-label">Wind speed</span><strong id="wind-speed">12 km/h</strong></div></div>
+        <div class="detail"><span class="detail-icon">💧</span><div><span class="detail-label">Humidity</span><strong id="humidity">65%</strong></div></div>
+        <div class="detail"><span class="detail-icon">🌡️</span><div><span class="detail-label">Feels like</span><strong id="detail-feels">31°</strong></div></div>
+      </div>
+    </section>
+
+    <section class="forecast-section" aria-labelledby="forecast-heading">
+      <div class="section-heading">
+        <div><p class="card-kicker">PLAN AHEAD</p><h2 id="forecast-heading">7-Day Forecast</h2></div>
+        <span class="unit-label">Temperature · °C</span>
+      </div>
+      <div id="forecast-list" class="forecast-list">
+        <article class="forecast-card"><span class="day">Today</span><span class="forecast-icon">🌤️</span><span class="forecast-condition">Partly cloudy</span><strong>30° <span>/ 23°</span></strong></article>
+        <article class="forecast-card"><span class="day">Tue</span><span class="forecast-icon">☀️</span><span class="forecast-condition">Sunny</span><strong>31° <span>/ 22°</span></strong></article>
+        <article class="forecast-card"><span class="day">Wed</span><span class="forecast-icon">🌦️</span><span class="forecast-condition">Showers</span><strong>28° <span>/ 22°</span></strong></article>
+        <article class="forecast-card"><span class="day">Thu</span><span class="forecast-icon">⛅</span><span class="forecast-condition">Cloudy</span><strong>29° <span>/ 21°</span></strong></article>
+        <article class="forecast-card"><span class="day">Fri</span><span class="forecast-icon">☀️</span><span class="forecast-condition">Sunny</span><strong>32° <span>/ 23°</span></strong></article>
+        <article class="forecast-card"><span class="day">Sat</span><span class="forecast-icon">🌧️</span><span class="forecast-condition">Rain</span><strong>27° <span>/ 21°</span></strong></article>
+        <article class="forecast-card"><span class="day">Sun</span><span class="forecast-icon">🌤️</span><span class="forecast-condition">Partly cloudy</span><strong>30° <span>/ 22°</span></strong></article>
+      </div>
+    </section>
+
+    <footer>Made with <span aria-label="love">♥</span> · Weather data by Open-Meteo</footer>
+  </main>
+</body>
+</html>
